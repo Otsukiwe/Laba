@@ -38,3 +38,10 @@ main {
 section h2 {
     margin-bottom: 1rem;
 }
+
+footer {
+    background-color: aliceblue;
+    color: wheat;
+    text-align: center;
+    padding: 1rem;
+}
