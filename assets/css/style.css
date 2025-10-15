@@ -12,3 +12,20 @@
 body {
     font-family: "Sixtyfour Convergence", sans-serif;
 }
+
+header {
+    background-color: aliceblue;
+    color:wheat;
+    padding: 1rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
